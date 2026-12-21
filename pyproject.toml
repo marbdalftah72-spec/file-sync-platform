@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-sync-platform"
+version = "0.1.0"
+description = "Standard-library-only file synchronization platform: manifests, chunking, dedup, conflicts, snapshots, reporting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar (AI Engineer)" }]
+dependencies = []
+
+[project.scripts]
+filesync = "filesync.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
