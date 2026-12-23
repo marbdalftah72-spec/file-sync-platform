@@ -34,7 +34,7 @@ No third-party dependencies. Python 3.10+.
 ## Quick start
 
 ```bash
-cd project91-file-sync-platform
+cd file-sync-platform
 export PYTHONPATH=src
 
 # scan a directory into a manifest
@@ -98,4 +98,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![File Sync Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=file-sync-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
